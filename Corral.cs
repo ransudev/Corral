@@ -19,6 +19,14 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
+[assembly: AssemblyTitle("Corral")]
+[assembly: AssemblyProduct("Corral")]
+[assembly: AssemblyDescription("Desktop icon fences for Windows")]
+[assembly: AssemblyCopyright("Copyright (c) 2026 ransudev")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyInformationalVersion("1.0.0")]
+
 namespace Corral
 {
     // ------------------------------------------------------------------ config
